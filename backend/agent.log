@@ -1,0 +1,102 @@
+2026-12-21 11:57:53,934 | INFO | models.ollama_client | Succesfully Received Response from Ollama
+2026-12-21 13:19:52,036 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 13:20:07,280 | INFO | models.ollama_client | Succesfully Received Response from Ollama
+2026-12-21 13:23:57,649 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 13:27:32,994 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 13:27:41,105 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 13:28:11,816 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 13:28:25,386 | INFO | models.ollama_client | Succesfully Received Response from Ollama
+2026-12-21 13:28:30,357 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 13:28:39,531 | INFO | models.ollama_client | Succesfully Received Response from Ollama
+2026-12-21 13:29:16,158 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 13:29:22,499 | INFO | models.ollama_client | Succesfully Received Response from Ollama
+2026-12-21 13:47:11,642 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 13:47:23,298 | INFO | models.ollama_client | Succesfully Received Response from Ollama
+2026-12-21 13:47:30,721 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 13:47:39,368 | INFO | models.ollama_client | Succesfully Received Response from Ollama
+2026-12-21 13:47:44,738 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 13:48:35,664 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 13:48:39,752 | ERROR | models.ollama_client | Gotta Go Fast Boy
+2026-12-21 13:49:07,772 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 13:49:11,853 | ERROR | models.ollama_client | Request took too long
+2026-12-21 13:49:18,866 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 13:49:26,031 | INFO | models.ollama_client | Succesfully Received Response from Ollama
+2026-12-21 14:00:49,765 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 14:01:09,985 | INFO | models.ollama_client | Succesfully Received Response from Ollama
+2026-12-21 14:02:52,748 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 14:03:00,317 | INFO | models.ollama_client | Succesfully Received Response from Ollama
+2026-12-21 14:05:18,100 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 14:05:23,436 | INFO | models.ollama_client | Succesfully Received Response from Ollama
+2026-12-21 14:06:33,331 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 14:06:35,448 | ERROR | models.ollama_client | HTTP error | Status: 404 | Reason: Not Found
+2026-12-21 14:07:07,663 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 14:07:09,776 | ERROR | models.ollama_client | HTTP error | Status: 404 | Reason: Not Found
+2026-12-21 14:07:37,727 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 14:07:41,876 | ERROR | models.ollama_client | URL error: [WinError 10061] No connection could be made because the target machine actively refused it
+2026-12-21 14:08:04,093 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 14:08:09,811 | INFO | models.ollama_client | Succesfully Received Response from Ollama
+2026-12-21 14:10:34,596 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 14:10:41,746 | INFO | models.ollama_client | Succesfully Received Response from Ollama | HTTP Status: 200
+2026-12-21 14:35:29,228 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 14:35:49,265 | INFO | models.ollama_client | Succesfully Received Response from Ollama | HTTP Status: 200
+2026-12-21 14:36:14,309 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 14:36:20,755 | INFO | models.ollama_client | Succesfully Received Response from Ollama | HTTP Status: 200
+2026-12-21 14:37:15,041 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 14:37:21,623 | ERROR | models.ollama_client | Missing key in Ollama response: 'missing_key'
+2026-12-21 14:53:15,283 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 14:53:26,996 | ERROR | models.ollama_client | Missing key in Ollama response: 'missing_key'
+2026-12-21 14:53:53,432 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 14:53:59,738 | INFO | models.ollama_client | Succesfully Received Response from Ollama | HTTP Status: 200
+2026-12-21 17:37:22,916 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 17:37:43,514 | INFO | models.ollama_client | Succesfully Received Response from Ollama | HTTP Status: 200
+2026-12-21 20:02:34,104 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 20:02:48,022 | INFO | models.ollama_client | Succesfully Received Response from Ollama | HTTP Status: 200
+2026-12-21 20:04:05,546 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 20:04:12,379 | INFO | models.ollama_client | Succesfully Received Response from Ollama | HTTP Status: 200
+2026-12-21 20:33:10,444 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 20:33:43,460 | INFO | models.ollama_client | Succesfully Received Response from Ollama | HTTP Status: 200
+2026-12-21 20:36:57,951 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 20:37:09,303 | INFO | models.ollama_client | Succesfully Received Response from Ollama | HTTP Status: 200
+2026-12-21 20:37:12,433 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 22:25:35,690 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 22:25:56,816 | INFO | models.ollama_client | Succesfully Received Response from Ollama | HTTP Status: 200
+2026-12-21 22:25:56,820 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 22:26:12,812 | INFO | models.ollama_client | Succesfully Received Response from Ollama | HTTP Status: 200
+2026-12-21 23:18:33,628 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 23:18:52,108 | INFO | models.ollama_client | Succesfully Received Response from Ollama | HTTP Status: 200
+2026-12-21 23:19:59,291 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 23:20:15,244 | INFO | models.ollama_client | Succesfully Received Response from Ollama | HTTP Status: 200
+2026-12-21 23:41:01,143 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 23:41:19,897 | INFO | models.ollama_client | Succesfully Received Response from Ollama | HTTP Status: 200
+2026-12-21 23:41:21,835 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-21 23:41:32,507 | INFO | models.ollama_client | Succesfully Received Response from Ollama | HTTP Status: 200
+2026-12-23 22:27:22,737 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-23 22:27:26,982 | ERROR | models.ollama_client | URL error: [WinError 10061] No connection could be made because the target machine actively refused it
+2026-12-23 22:27:57,806 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-23 22:28:26,963 | INFO | models.ollama_client | Succesfully Received Response from Ollama | HTTP Status: 200
+2026-12-23 22:35:01,742 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-23 22:35:12,781 | INFO | models.ollama_client | Succesfully Received Response from Ollama | HTTP Status: 200
+2026-12-23 22:35:12,805 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-23 22:35:38,144 | INFO | models.ollama_client | Succesfully Received Response from Ollama | HTTP Status: 200
+2026-12-23 23:50:32,267 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-23 23:50:44,845 | INFO | models.ollama_client | Succesfully Received Response from Ollama | HTTP Status: 200
+2026-12-23 23:50:44,946 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-23 23:50:52,747 | INFO | models.ollama_client | Succesfully Received Response from Ollama | HTTP Status: 200
+2026-12-23 23:50:52,759 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-23 23:50:58,657 | INFO | models.ollama_client | Succesfully Received Response from Ollama | HTTP Status: 200
+2026-12-24 13:29:16,188 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-24 13:29:20,514 | ERROR | models.ollama_client | URL error: [WinError 10061] No connection could be made because the target machine actively refused it
+2026-12-24 13:29:20,559 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-24 13:29:24,632 | ERROR | models.ollama_client | URL error: [WinError 10061] No connection could be made because the target machine actively refused it
+2026-12-24 13:29:24,633 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-24 13:29:28,707 | ERROR | models.ollama_client | URL error: [WinError 10061] No connection could be made because the target machine actively refused it
+2026-12-24 13:29:28,709 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-24 13:29:32,802 | ERROR | models.ollama_client | URL error: [WinError 10061] No connection could be made because the target machine actively refused it
+2026-12-24 13:29:43,237 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-24 13:30:21,842 | INFO | models.ollama_client | Succesfully Received Response from Ollama | HTTP Status: 200
+2026-12-24 13:30:21,862 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-24 13:30:28,452 | INFO | models.ollama_client | Succesfully Received Response from Ollama | HTTP Status: 200
+2026-12-24 13:30:28,453 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-24 13:30:33,187 | INFO | models.ollama_client | Succesfully Received Response from Ollama | HTTP Status: 200
+2026-12-24 13:30:33,189 | INFO | models.ollama_client | Sending Request to Ollama
+2026-12-24 13:30:40,250 | INFO | models.ollama_client | Succesfully Received Response from Ollama | HTTP Status: 200
